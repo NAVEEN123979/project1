@@ -1,0 +1,28 @@
+{
+  "models": [
+    {
+      "id": "gpt-3.5",
+      "name": "GPT-3.5"
+    },
+    {
+      "id": "gpt-4",
+      "name": "GPT-4"
+    },
+    {
+      "id": "custom",
+      "name": "Custom"
+    }
+  ],
+  "templates": [
+    {
+      "id": "t1",
+      "name": "Summarize",
+      "prompt": "Summarize:"
+    },
+    {
+      "id": "t2",
+      "name": "Explain",
+      "prompt": "Explain like I'm 5:"
+    }
+  ]
+}
